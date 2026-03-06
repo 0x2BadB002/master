@@ -1,0 +1,4 @@
+*.docx
+/.vagrant/
+.ruby-lsp/
+/*.json
